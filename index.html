@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jimmy ROELANDT-MERCK · Contact</title>
+<meta name="description" content="Coordonnées de Jimmy ROELANDT-MERCK">
+<style>
+  :root {
+    --indigo: #4338ca; --violet: #7c3aed; --rose: #db2777;
+    --ink: #1e1b4b; --muted: #6b6a8a; --tint: #eeebff; --white: #fff;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { min-height: 100%; }
+  body {
+    font-family: "Poppins", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    color: var(--ink);
+    background: linear-gradient(155deg, var(--indigo) 0%, var(--violet) 55%, var(--rose) 100%) fixed;
+    display: grid; place-items: center; padding: 28px 18px;
+  }
+  .card {
+    width: 100%; max-width: 440px; background: var(--white);
+    border-radius: 36px; padding: 40px 28px 30px;
+    box-shadow: 0 30px 70px rgba(20, 10, 60, .35);
+    text-align: center;
+  }
+  .avatar {
+    width: 104px; height: 104px; border-radius: 50%; margin: 0 auto 20px;
+    display: grid; place-items: center; color: var(--white);
+    font-size: 36px; font-weight: 700; letter-spacing: 1px;
+    background: linear-gradient(135deg, var(--indigo), var(--violet) 60%, var(--rose));
+    box-shadow: 0 10px 24px rgba(124, 58, 237, .4);
+  }
+  h1 { font-size: 26px; line-height: 1.2; font-weight: 700; }
+  .bar { width: 52px; height: 5px; border-radius: 3px; background: var(--rose); margin: 18px auto 26px; }
+  .rows { display: grid; gap: 12px; text-align: left; }
+  .row {
+    display: flex; align-items: center; gap: 14px; padding: 12px 14px;
+    border-radius: 20px; background: #f6f5ff; color: inherit; text-decoration: none;
+    font-size: 16px; font-weight: 500; overflow-wrap: anywhere;
+  }
+  a.row:hover, a.row:focus-visible { background: var(--tint); outline: none; }
+  a.row:focus-visible { box-shadow: 0 0 0 3px var(--violet); }
+  .ico {
+    flex: none; width: 46px; height: 46px; border-radius: 15px; background: var(--tint);
+    display: grid; place-items: center; color: var(--indigo);
+  }
+  .ico svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .save {
+    display: block; margin-top: 24px; padding: 16px 20px; border-radius: 20px;
+    background: linear-gradient(120deg, var(--indigo), var(--violet));
+    color: var(--white); font-weight: 600; font-size: 17px; text-decoration: none;
+    box-shadow: 0 12px 26px rgba(79, 70, 229, .38);
+  }
+  .save:hover { filter: brightness(1.08); }
+  .save:focus-visible { outline: 3px solid var(--rose); outline-offset: 3px; }
+  .hint { margin-top: 14px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="avatar" aria-hidden="true">JR</div>
+    <h1>Jimmy ROELANDT-MERCK</h1>
+    <div class="bar"></div>
+
+    <div class="rows">
+      <div class="row">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+        <span>13 Boulevard Leblois</span>
+      </div>
+      <a class="row" href="tel:+33615393033">
+        <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
+        <span>06 15 39 30 33</span>
+      </a>
+      <a class="row" href="mailto:roelandt.jimmy03@gmail.com">
+        <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+        <span>roelandt.jimmy03@gmail.com</span>
+      </a>
+    </div>
+
+    <a class="save" href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0D%0AVERSION%3A3.0%0D%0AN%3AROELANDT-MERCK%3BJimmy%3B%3B%3B%0D%0AFN%3AJimmy%20ROELANDT-MERCK%0D%0AADR%3BTYPE%3DHOME%3A%3B%3B13%20Boulevard%20Leblois%3B%3B%3B%3B%0D%0ATEL%3BTYPE%3DCELL%3A%2B33615393033%0D%0AEMAIL%3Aroelandt.jimmy03%40gmail.com%0D%0AEND%3AVCARD%0D%0A" download="Jimmy-ROELANDT-MERCK.vcf">Enregistrer dans mes contacts</a>
+    <p class="hint">Touchez un numéro ou une adresse e-mail pour m’appeler ou m’écrire.</p>
+  </main>
+</body>
+</html>
